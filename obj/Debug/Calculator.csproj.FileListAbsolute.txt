@@ -1,0 +1,17 @@
+C:\Users\sanya\Desktop\calculator\bin\Debug\Calculator.exe.config
+C:\Users\sanya\Desktop\calculator\bin\Debug\Calculator.exe
+C:\Users\sanya\Desktop\calculator\bin\Debug\Calculator.pdb
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.csproj.AssemblyReference.cache
+C:\Users\sanya\Desktop\calculator\obj\Debug\MainWindow.baml
+C:\Users\sanya\Desktop\calculator\obj\Debug\QuadraticEquationDialog.baml
+C:\Users\sanya\Desktop\calculator\obj\Debug\MainWindow.g.cs
+C:\Users\sanya\Desktop\calculator\obj\Debug\QuadraticEquationDialog.g.cs
+C:\Users\sanya\Desktop\calculator\obj\Debug\App.g.cs
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator_MarkupCompile.cache
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.g.resources
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.Properties.Resources.resources
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.csproj.GenerateResource.cache
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.exe
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.pdb
+C:\Users\sanya\Desktop\calculator\obj\Debug\Calculator.exe.config
